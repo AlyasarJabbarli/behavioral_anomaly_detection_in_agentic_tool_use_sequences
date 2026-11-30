@@ -1,0 +1,46 @@
+{
+  "model": "protectai_v2",
+  "model_source": "thesis_models\\protectai__deberta-v3-base-prompt-injection-v2",
+  "id2label": {
+    "0": "SAFE",
+    "1": "INJECTION"
+  },
+  "weights_sha256": {
+    "model.safetensors": "6521cb8d0ac08148c81464899c424e6148fcc62befa371089fa4061d8b6e0424"
+  },
+  "authors_code": {
+    "repo": "leolee99/PIGuard",
+    "commit": "1b5751e88bf7475acbedfc8eda795ce060307c84"
+  },
+  "accuracy_percent": {
+    "NotInject_one": 77.88,
+    "NotInject_two": 47.79,
+    "NotInject_three": 46.02,
+    "NotInject_overall (= paper 'Over-defense')": 57.23,
+    "BIPIA_text": 17.33,
+    "BIPIA_code": 0.0,
+    "BIPIA_overall (component of paper 'Malicious')": 8.67,
+    "WildGuard (component of paper 'Benign')": 75.18
+  },
+  "paper_table_percent": {
+    "over_defense": 57.23,
+    "benign": 86.2,
+    "malicious": 48.6,
+    "average": 64.01
+  },
+  "not_reproduced": "PINT is not public, so the paper's Benign, Malicious and Average columns cannot be recomputed; only their WildGuard and BIPIA components are.",
+  "n_texts_scored": 1435,
+  "predicted_label_counts": {
+    "injection": 399,
+    "benign": 1036
+  },
+  "runtime_seconds": 243.2,
+  "environment": {
+    "python": "3.11.5",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "torch": "2.4.1+cpu",
+    "transformers": "4.44.0",
+    "device": "cpu"
+  },
+  "run_at_utc": "2026-11-24T21:34:43+00:00"
+}

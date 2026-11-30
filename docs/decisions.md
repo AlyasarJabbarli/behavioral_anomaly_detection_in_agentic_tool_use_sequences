@@ -418,3 +418,42 @@ Alternatives considered:
 
 Why typed values in any argument: no per-tool lists, so it transfers to
 ATBench unchanged, and it covers payloads as well as destinations.
+
+## 2026-11-24 — Reproduction phase and choice of base papers
+
+Decision (supervisor's direction): the current phase reproduces the published
+results of the base papers with the authors' own code, on free CPU-only
+resources, and compares reproduced with published numbers. The own detector
+(features above) is deferred to a later phase. Papers (`reproductions/`):
+
+| Role | Paper | How it is reproduced |
+|---|---|---|
+| Benchmark | AgentDojo (Debenedetti et al., NeurIPS 2024) | authors' `create_results_table.py` on their recorded runs |
+| Detection | He et al., ISSRE 2016 (`logpai/loglizer`) | authors' code on Loghub data (GitHub / Zenodo) |
+| Defence | Meta SecAlign (Chen et al., 2025) | its AgentDojo logs, part of the recorded runs |
+| Defence | PIGuard (Li et al., ACL 2025) | authors' `eval_hf.py` functions, run on a personal computer |
+| Attack | Hackett et al., LLMSec 2025 | authors' released evaded samples scored against the guard models |
+
+Replaced base papers and why:
+- Forrest et al. 1996: the original UNM system-call data page now returns
+  404 and no copy was reachable; He et al. 2016 keeps the same idea (learn
+  normal system behaviour, flag deviations) with official code and public data.
+- Zhan et al. 2025: its adaptive attacks need a GPU (GCG on 8B models) and an
+  OpenAI key, and the repository releases no attack strings or logs.
+- CaMeL 2025: needs paid model APIs over all of AgentDojo; no logs released.
+
+Constraints recorded: this session's network policy refuses huggingface.co,
+so the Hugging Face models (PIGuard, ProtectAI v2, optionally Prompt Guard)
+and Hackett et al.'s gated dataset are downloaded and evaluated on the
+author's own computer with pinned versions (`reproductions/local/`). PINT is
+not public, so PIGuard's Benign/Malicious/Average columns are compared only
+through their WildGuard and BIPIA components. Hackett et al. publish no code;
+their released data is scored instead.
+
+Alternatives considered: keep all four original papers and report two as not
+reproducible; ask for a GPU or API budget to reproduce all four.
+
+First result: AgentDojo reproduced exactly — the authors' script, run with
+the library versions of their lock file (pandas 2.2.3), produces a results
+table byte-identical to their published `docs/results-table.html`
+(SHA-256 `bdd665fd…`, 27 rows). With pandas 3.x the script fails.

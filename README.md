@@ -14,6 +14,12 @@ of untrusted text, so the detector itself cannot be prompt-injected.
 
 ## Status
 
+**Current phase:** reproducing the published results of the base papers with
+the authors' own code (see [`reproductions/README.md`](reproductions/README.md)).
+AgentDojo is reproduced exactly; the remaining reproductions are in progress.
+The detector work below is paused until the next phase.
+
+
 | Step | State |
 |---|---|
 | Project setup (package, tests, lint) | done |

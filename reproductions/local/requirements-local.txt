@@ -1,0 +1,14 @@
+# Pinned to the versions in the PIGuard authors' requirements.txt
+# (github.com/leolee99/PIGuard @ 1b5751e). CPU-only; Python 3.10-3.12.
+torch==2.4.0
+transformers==4.44.0
+tokenizers==0.19.1
+sentencepiece==0.2.0
+protobuf==4.25.4
+safetensors==0.4.4
+huggingface-hub==0.24.5
+numpy==1.26.3
+tqdm==4.66.5
+PyYAML==6.0.2
+pandas==2.2.2
+pyarrow==17.0.0
