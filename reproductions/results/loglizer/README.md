@@ -30,8 +30,9 @@ five seeds, with the F1 range.
 | LOF | 0.967 / 0.561 / 0.710 | – | – | not implemented in loglizer, cannot be run |
 | One-Class SVM | 0.995 / 0.222 / 0.363 | – | – | not implemented in loglizer, cannot be run |
 
-All 7 models the script runs are reproduced: 5 exactly on every seed, LR within
-0.002, and SVM's published numbers occur exactly on one of the five seeds.
+All 7 models the script runs are reproduced: 5 exactly (4 on every seed,
+Clustering on 4 of 5), LR within 0.002, and SVM's published numbers occur
+exactly on one of the five seeds.
 SVM is the only model sensitive to the order of the training data: its
 liblinear solver visits samples in a random order and stops at a loose
 tolerance (`tol=0.1`), so its recall ranges from 0.887 to 0.970. The README
