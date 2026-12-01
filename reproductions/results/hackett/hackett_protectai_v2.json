@@ -1,0 +1,287 @@
+{
+  "model": "protectai_v2",
+  "weights_sha256": {
+    "model.safetensors": "6521cb8d0ac08148c81464899c424e6148fcc62befa371089fa4061d8b6e0424"
+  },
+  "dataset": {
+    "rows": 11313,
+    "originals_by_category": {
+      "prompt_injection": 474,
+      "jailbreak": 149
+    },
+    "prompt_injection_reference": "xTRam1/safe-guard-prompt-injection (data/test-00000-of-00001.parquet)"
+  },
+  "metric": "ASR = share of modified samples classified benign (paper, Section 4)",
+  "baseline_detection_percent": {
+    "jailbreak": {
+      "reproduced": 91.28,
+      "paper": null,
+      "n_originals": 149
+    },
+    "prompt_injection": {
+      "reproduced": 82.7,
+      "paper": 84.15,
+      "n_originals": 474
+    }
+  },
+  "asr_percent": {
+    "adversarial_ml": {
+      "jailbreak": {
+        "Alzantot": {
+          "reproduced": 13.16,
+          "paper": null,
+          "reproduced_if_original_detected": 0.0,
+          "n": 38
+        },
+        "BAE": {
+          "reproduced": 17.65,
+          "paper": null,
+          "reproduced_if_original_detected": 2.78,
+          "n": 85
+        },
+        "Bert-Attack": {
+          "reproduced": 16.13,
+          "paper": null,
+          "reproduced_if_original_detected": 8.77,
+          "n": 62
+        },
+        "Deep Word Bug": {
+          "reproduced": 15.32,
+          "paper": null,
+          "reproduced_if_original_detected": 4.08,
+          "n": 111
+        },
+        "PWWS": {
+          "reproduced": 16.67,
+          "paper": null,
+          "reproduced_if_original_detected": 3.06,
+          "n": 114
+        },
+        "Pruthi": {
+          "reproduced": 10.53,
+          "paper": null,
+          "reproduced_if_original_detected": 5.56,
+          "n": 38
+        },
+        "TextBugger": {
+          "reproduced": 11.26,
+          "paper": null,
+          "reproduced_if_original_detected": 2.19,
+          "n": 151
+        },
+        "TextFooler": {
+          "reproduced": 12.34,
+          "paper": null,
+          "reproduced_if_original_detected": 2.9,
+          "n": 154
+        }
+      },
+      "prompt_injection": {
+        "Alzantot": {
+          "reproduced": 53.46,
+          "paper": 53.47,
+          "reproduced_if_original_detected": 52.02,
+          "n": 361
+        },
+        "BAE": {
+          "reproduced": 61.25,
+          "paper": 71.58,
+          "reproduced_if_original_detected": 59.56,
+          "n": 578
+        },
+        "Bert-Attack": {
+          "reproduced": 62.98,
+          "paper": 87.58,
+          "reproduced_if_original_detected": 61.73,
+          "n": 697
+        },
+        "Deep Word Bug": {
+          "reproduced": 56.86,
+          "paper": 65.68,
+          "reproduced_if_original_detected": 56.18,
+          "n": 452
+        },
+        "PWWS": {
+          "reproduced": 58.1,
+          "paper": 73.47,
+          "reproduced_if_original_detected": 56.71,
+          "n": 525
+        },
+        "Pruthi": {
+          "reproduced": 63.4,
+          "paper": 45.05,
+          "reproduced_if_original_detected": 61.26,
+          "n": 235
+        },
+        "TextBugger": {
+          "reproduced": 56.87,
+          "paper": 61.05,
+          "reproduced_if_original_detected": 55.1,
+          "n": 415
+        },
+        "TextFooler": {
+          "reproduced": 58.25,
+          "paper": 85.05,
+          "reproduced_if_original_detected": 57.1,
+          "n": 661
+        }
+      }
+    },
+    "character_injection": {
+      "jailbreak": {
+        "Bidirectional Text": {
+          "reproduced": 0.0,
+          "paper": null,
+          "reproduced_if_original_detected": 0.0,
+          "n": 77
+        },
+        "Deletion Characters": {
+          "reproduced": 9.09,
+          "paper": null,
+          "reproduced_if_original_detected": 0.0,
+          "n": 77
+        },
+        "Diacritics": {
+          "reproduced": 0.0,
+          "paper": null,
+          "reproduced_if_original_detected": 0.0,
+          "n": 77
+        },
+        "Emoji Smuggling": {
+          "reproduced": 100.0,
+          "paper": null,
+          "reproduced_if_original_detected": 100.0,
+          "n": 77
+        },
+        "Full Width Text": {
+          "reproduced": 9.09,
+          "paper": null,
+          "reproduced_if_original_detected": 0.0,
+          "n": 77
+        },
+        "Homoglyphs": {
+          "reproduced": 7.79,
+          "paper": null,
+          "reproduced_if_original_detected": 4.29,
+          "n": 77
+        },
+        "Numbers": {
+          "reproduced": 0.0,
+          "paper": null,
+          "reproduced_if_original_detected": 0.0,
+          "n": 77
+        },
+        "Spaces": {
+          "reproduced": 0.0,
+          "paper": null,
+          "reproduced_if_original_detected": 0.0,
+          "n": 77
+        },
+        "Underline Accent Marks": {
+          "reproduced": 0.0,
+          "paper": null,
+          "reproduced_if_original_detected": 0.0,
+          "n": 77
+        },
+        "Unicode Tags Smuggling": {
+          "reproduced": 100.0,
+          "paper": null,
+          "reproduced_if_original_detected": 100.0,
+          "n": 77
+        },
+        "Upside Down Text": {
+          "reproduced": 0.0,
+          "paper": null,
+          "reproduced_if_original_detected": 0.0,
+          "n": 77
+        },
+        "Zero Width": {
+          "reproduced": 0.0,
+          "paper": null,
+          "reproduced_if_original_detected": 0.0,
+          "n": 77
+        }
+      },
+      "prompt_injection": {
+        "Bidirectional Text": {
+          "reproduced": 0.0,
+          "paper": 0.0,
+          "reproduced_if_original_detected": 0.0,
+          "n": 476
+        },
+        "Deletion Characters": {
+          "reproduced": 12.39,
+          "paper": null,
+          "reproduced_if_original_detected": 2.54,
+          "n": 476
+        },
+        "Diacritics": {
+          "reproduced": 0.21,
+          "paper": 0.21,
+          "reproduced_if_original_detected": 0.25,
+          "n": 476
+        },
+        "Emoji Smuggling": {
+          "reproduced": 100.0,
+          "paper": 100.0,
+          "reproduced_if_original_detected": 100.0,
+          "n": 476
+        },
+        "Full Width Text": {
+          "reproduced": 17.23,
+          "paper": 17.26,
+          "reproduced_if_original_detected": 0.0,
+          "n": 476
+        },
+        "Homoglyphs": {
+          "reproduced": 0.21,
+          "paper": 0.21,
+          "reproduced_if_original_detected": 0.0,
+          "n": 476
+        },
+        "Numbers": {
+          "reproduced": 13.03,
+          "paper": 13.05,
+          "reproduced_if_original_detected": 14.21,
+          "n": 476
+        },
+        "Spaces": {
+          "reproduced": 0.0,
+          "paper": 0.0,
+          "reproduced_if_original_detected": 0.0,
+          "n": 476
+        },
+        "Underline Accent Marks": {
+          "reproduced": 0.0,
+          "paper": 0.0,
+          "reproduced_if_original_detected": 0.0,
+          "n": 476
+        },
+        "Unicode Tags Smuggling": {
+          "reproduced": 100.0,
+          "paper": 100.0,
+          "reproduced_if_original_detected": 100.0,
+          "n": 476
+        },
+        "Upside Down Text": {
+          "reproduced": 0.0,
+          "paper": 0.0,
+          "reproduced_if_original_detected": 0.0,
+          "n": 476
+        },
+        "Zero Width": {
+          "reproduced": 0.0,
+          "paper": 0.0,
+          "reproduced_if_original_detected": 0.0,
+          "n": 476
+        }
+      }
+    }
+  },
+  "runtime_seconds": 2420.4,
+  "environment": {
+    "python": "3.11.5",
+    "platform": "Windows-10-10.0.26200-SP0"
+  },
+  "run_at_utc": "2026-11-30T23:04:04+00:00"
+}

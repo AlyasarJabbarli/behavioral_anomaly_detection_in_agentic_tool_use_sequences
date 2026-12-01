@@ -10,7 +10,7 @@ using free CPU-only resources, and compare reproduced with published numbers.
 | Detection | He et al., *Experience Report: System Log Analysis for Anomaly Detection*, ISSRE 2016 | `logpai/loglizer` | here | planned |
 | Defence | Chen et al., *Meta SecAlign*, 2025 | `facebookresearch/Meta_SecAlign` | here (its AgentDojo logs are in the recorded runs) | planned |
 | Defence | Li et al., *PIGuard*, ACL 2025 | `leolee99/PIGuard` | personal computer (`local/`) | **reproduced**: Over-defense 57.23% for ProtectAI v2 (paper 57.23%) and 88.50% for PIGuard (paper 87.32%); see `results/piguard/` |
-| Attack | Hackett et al., *Bypassing Prompt Injection and Jailbreak Detection in LLM Guardrails*, LLMSec 2025 | none public; released dataset | personal computer (`local/`) | dataset layout known; scoring script ready |
+| Attack | Hackett et al., *Bypassing Prompt Injection and Jailbreak Detection in LLM Guardrails*, LLMSec 2025 | none public; released dataset | personal computer (`local/`) | **reproduced** (character injection vs ProtectAI v2: all 11 table values within 0.03 points, average 20.26% = paper); adversarial-ML samples only as transfer results; PIGuard added as an extension; see `results/hackett/` |
 
 Not reproducible with free CPU resources (documented, replaced above):
 Forrest et al. 1996 (data no longer online), Zhan et al. 2025 (GPU attacks on
