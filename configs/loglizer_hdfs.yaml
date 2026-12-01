@@ -1,0 +1,6 @@
+# Run settings for reproductions/loglizer/run_hdfs_benchmark.py.
+# The authors' benchmark shuffles the training set without a seed, and the
+# DecisionTree, SVM and LR models draw from numpy's global random generator.
+# Each run seeds that generator once; the authors' seed is unknown, so the
+# benchmark is repeated over several seeds.
+seeds: [0, 1, 2, 3, 4]

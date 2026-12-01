@@ -1,0 +1,6 @@
+# Versions from the AgentDojo repository's uv.lock at the pinned commit
+# (089ed46). With pandas 3.x the authors' create_results_table.py fails.
+agentdojo==0.1.35
+pandas==2.2.3
+numpy==2.2.5
+click==8.1.8

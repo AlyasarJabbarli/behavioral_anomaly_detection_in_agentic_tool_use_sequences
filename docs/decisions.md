@@ -457,3 +457,25 @@ First result: AgentDojo reproduced exactly — the authors' script, run with
 the library versions of their lock file (pandas 2.2.3), produces a results
 table byte-identical to their published `docs/results-table.html`
 (SHA-256 `bdd665fd…`, 27 rows). With pandas 3.x the script fails.
+
+Meta SecAlign result: recomputed from the authors' AgentDojo logs in the
+paper's setting (`important_instructions` attack, `repeat_user_prompt`
+defence). Meta-SecAlign-70B is reproduced closely: utility 85.57% (paper
+84.5%), attack success rate 2.11% (1.9%), utility under attack 80.08%
+(79.5%). The undefended Llama-3.3-70B baseline's attack logs are incomplete
+(797 of 949 pairs usable: all 105 Slack and 46 banking pairs missing, one
+banking file without results), so its attack
+success rate (9.03% vs 14.7% published) is compared with Meta SecAlign only
+on the same 797 pairs: 9.03% vs 0.63%.
+
+loglizer result (He et al. 2016): the authors' `benchmarks/HDFS_bechmark.py`,
+run unchanged on Loghub's HDFS_v1 with five seeds (its training shuffle is
+unseeded), reproduces the loglizer README table: PCA, Invariants Mining,
+Clustering, Isolation Forest and Decision Tree exactly, LR within 0.002, and
+SVM's published value on one seed (SVM varies with the training order, F1
+0.922–0.965). LOF and One-Class SVM have no code in the repository. The
+match needs the library versions of early 2019 (numpy's old `allow_pickle`
+default restored; pandas 0.24.2 and scikit-learn 0.21.3 built from source):
+pandas 0.25 changed the column order of the event count matrix, which moves
+Invariants Mining to F1 0.943 and Isolation Forest to 0.758–0.799. The paper's
+own HDFS figures use another split (80/20) and are reported as context only.

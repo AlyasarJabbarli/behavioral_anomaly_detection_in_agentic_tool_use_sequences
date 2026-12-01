@@ -1,0 +1,620 @@
+{
+  "paper": "He et al., Experience Report: System Log Analysis for Anomaly Detection, ISSRE 2016",
+  "loglizer_commit": "ac67f9727acb660687a77b9c8042553aaa185cd3",
+  "authors_script": "benchmarks/HDFS_bechmark.py",
+  "published_table": "loglizer README.md, 'Benchmarking results' (HDFS)",
+  "data": {
+    "hdfs_v1_zip_md5": "76a24b4d9a6164d543fb275f89773260",
+    "hdfs_npz_sha256": "0ccfacd40ff339f7f1755906f8121c1589a20acb8a2a625839a5caa9f66d91a7"
+  },
+  "settings": {
+    "numpy_load_allow_pickle": true,
+    "numpy_global_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "environment": {
+    "python": "3.8.20",
+    "numpy": "1.17.5",
+    "scipy": "1.3.3",
+    "pandas": "0.24.2",
+    "scikit-learn": "0.21.3"
+  },
+  "runs": {
+    "0": {
+      "seconds": 209,
+      "train": {
+        "PCA": {
+          "precision": 0.9746100834240116,
+          "recall": 0.638318090034446,
+          "f1": 0.7714060144979545
+        },
+        "InvariantsMiner": {
+          "precision": 0.888628762541806,
+          "recall": 0.9467870293384012,
+          "f1": 0.9167864742078325
+        },
+        "LogClustering": {
+          "precision": 1.0,
+          "recall": 0.7189689986934316,
+          "f1": 0.8365118850193477
+        },
+        "IsolationForest": {
+          "precision": 0.8310003852574804,
+          "recall": 0.7686186007839411,
+          "f1": 0.7985931136616069
+        },
+        "LR": {
+          "precision": 0.9563704164077067,
+          "recall": 0.9138852595320109,
+          "f1": 0.934645286686103
+        },
+        "SVM": {
+          "precision": 0.9616835651968876,
+          "recall": 0.9688799144791543,
+          "f1": 0.9652683273179102
+        },
+        "DecisionTree": {
+          "precision": 0.99810224172696,
+          "recall": 0.9995248841905214,
+          "f1": 0.9988130563798221
+        }
+      },
+      "test": {
+        "PCA": {
+          "precision": 0.9748221127531472,
+          "recall": 0.6346359425109871,
+          "f1": 0.7687769784172663
+        },
+        "InvariantsMiner": {
+          "precision": 0.8875125544024104,
+          "recall": 0.9446490081957477,
+          "f1": 0.9151898734177216
+        },
+        "LogClustering": {
+          "precision": 1.0,
+          "recall": 0.7203943461218673,
+          "f1": 0.8374758354045844
+        },
+        "IsolationForest": {
+          "precision": 0.8296305700139647,
+          "recall": 0.776220453735598,
+          "f1": 0.8020373097692685
+        },
+        "LR": {
+          "precision": 0.9548515839361437,
+          "recall": 0.9093716593419646,
+          "f1": 0.9315568534404088
+        },
+        "SVM": {
+          "precision": 0.9592388112298837,
+          "recall": 0.969948925050481,
+          "f1": 0.9645641389085755
+        },
+        "DecisionTree": {
+          "precision": 0.9978619788573465,
+          "recall": 0.9978619788573465,
+          "f1": 0.9978619788573465
+        }
+      }
+    },
+    "1": {
+      "seconds": 217,
+      "train": {
+        "PCA": {
+          "precision": 0.9746100834240116,
+          "recall": 0.638318090034446,
+          "f1": 0.7714060144979545
+        },
+        "InvariantsMiner": {
+          "precision": 0.888628762541806,
+          "recall": 0.9467870293384012,
+          "f1": 0.9167864742078325
+        },
+        "LogClustering": {
+          "precision": 1.0,
+          "recall": 0.7189689986934316,
+          "f1": 0.8365118850193477
+        },
+        "IsolationForest": {
+          "precision": 0.8310003852574804,
+          "recall": 0.7686186007839411,
+          "f1": 0.7985931136616069
+        },
+        "LR": {
+          "precision": 0.9566028351156429,
+          "recall": 0.9137664805796413,
+          "f1": 0.9346941255087783
+        },
+        "SVM": {
+          "precision": 0.9618215845290081,
+          "recall": 0.9156669438175555,
+          "f1": 0.938176950225143
+        },
+        "DecisionTree": {
+          "precision": 0.99810224172696,
+          "recall": 0.9995248841905214,
+          "f1": 0.9988130563798221
+        }
+      },
+      "test": {
+        "PCA": {
+          "precision": 0.9748221127531472,
+          "recall": 0.6346359425109871,
+          "f1": 0.7687769784172663
+        },
+        "InvariantsMiner": {
+          "precision": 0.8875125544024104,
+          "recall": 0.9446490081957477,
+          "f1": 0.9151898734177216
+        },
+        "LogClustering": {
+          "precision": 1.0,
+          "recall": 0.7203943461218673,
+          "f1": 0.8374758354045844
+        },
+        "IsolationForest": {
+          "precision": 0.8296305700139647,
+          "recall": 0.776220453735598,
+          "f1": 0.8020373097692685
+        },
+        "LR": {
+          "precision": 0.9548403193612774,
+          "recall": 0.9091341014372253,
+          "f1": 0.9314268329783998
+        },
+        "SVM": {
+          "precision": 0.9592805395953036,
+          "recall": 0.912222354198836,
+          "f1": 0.9351598173515981
+        },
+        "DecisionTree": {
+          "precision": 0.9978622327790974,
+          "recall": 0.9979807578097161,
+          "f1": 0.997921491775046
+        }
+      }
+    },
+    "2": {
+      "seconds": 214,
+      "train": {
+        "PCA": {
+          "precision": 0.9746100834240116,
+          "recall": 0.638318090034446,
+          "f1": 0.7714060144979545
+        },
+        "InvariantsMiner": {
+          "precision": 0.888628762541806,
+          "recall": 0.9467870293384012,
+          "f1": 0.9167864742078325
+        },
+        "LogClustering": {
+          "precision": 1.0,
+          "recall": 0.7188502197410619,
+          "f1": 0.8364314836569691
+        },
+        "IsolationForest": {
+          "precision": 0.8310003852574804,
+          "recall": 0.7686186007839411,
+          "f1": 0.7985931136616069
+        },
+        "LR": {
+          "precision": 0.9564624162738774,
+          "recall": 0.9159045017222948,
+          "f1": 0.935744190279716
+        },
+        "SVM": {
+          "precision": 0.9612975951903807,
+          "recall": 0.9116284594369878,
+          "f1": 0.9358044260196305
+        },
+        "DecisionTree": {
+          "precision": 0.99810224172696,
+          "recall": 0.9995248841905214,
+          "f1": 0.9988130563798221
+        }
+      },
+      "test": {
+        "PCA": {
+          "precision": 0.9748221127531472,
+          "recall": 0.6346359425109871,
+          "f1": 0.7687769784172663
+        },
+        "InvariantsMiner": {
+          "precision": 0.8875125544024104,
+          "recall": 0.9446490081957477,
+          "f1": 0.9151898734177216
+        },
+        "LogClustering": {
+          "precision": 1.0,
+          "recall": 0.7202755671694976,
+          "f1": 0.8373955672167369
+        },
+        "IsolationForest": {
+          "precision": 0.8296305700139647,
+          "recall": 0.776220453735598,
+          "f1": 0.8020373097692685
+        },
+        "LR": {
+          "precision": 0.9549583177802663,
+          "recall": 0.9116284594369878,
+          "f1": 0.9327904715605251
+        },
+        "SVM": {
+          "precision": 0.9586103097955601,
+          "recall": 0.9078275329611593,
+          "f1": 0.9325280624694973
+        },
+        "DecisionTree": {
+          "precision": 0.9978617248752673,
+          "recall": 0.9977431999049768,
+          "f1": 0.997802458870345
+        }
+      }
+    },
+    "3": {
+      "seconds": 217,
+      "train": {
+        "PCA": {
+          "precision": 0.9746100834240116,
+          "recall": 0.638318090034446,
+          "f1": 0.7714060144979545
+        },
+        "InvariantsMiner": {
+          "precision": 0.888628762541806,
+          "recall": 0.9467870293384012,
+          "f1": 0.9167864742078325
+        },
+        "LogClustering": {
+          "precision": 1.0,
+          "recall": 0.7190877776458011,
+          "f1": 0.8365922752711946
+        },
+        "IsolationForest": {
+          "precision": 0.8310003852574804,
+          "recall": 0.7686186007839411,
+          "f1": 0.7985931136616069
+        },
+        "LR": {
+          "precision": 0.9565271394857782,
+          "recall": 0.9147167121985984,
+          "f1": 0.9351548269581056
+        },
+        "SVM": {
+          "precision": 0.9618251928020566,
+          "recall": 0.8888229005820169,
+          "f1": 0.9238841903821223
+        },
+        "DecisionTree": {
+          "precision": 0.99810224172696,
+          "recall": 0.9995248841905214,
+          "f1": 0.9988130563798221
+        }
+      },
+      "test": {
+        "PCA": {
+          "precision": 0.9748221127531472,
+          "recall": 0.6346359425109871,
+          "f1": 0.7687769784172663
+        },
+        "InvariantsMiner": {
+          "precision": 0.8875125544024104,
+          "recall": 0.9446490081957477,
+          "f1": 0.9151898734177216
+        },
+        "LogClustering": {
+          "precision": 1.0,
+          "recall": 0.7205131250742368,
+          "f1": 0.8375560925094926
+        },
+        "IsolationForest": {
+          "precision": 0.8296305700139647,
+          "recall": 0.776220453735598,
+          "f1": 0.8020373097692685
+        },
+        "LR": {
+          "precision": 0.9547832585949177,
+          "recall": 0.9104406699132913,
+          "f1": 0.9320848787012829
+        },
+        "SVM": {
+          "precision": 0.9596349145134336,
+          "recall": 0.8866848794393634,
+          "f1": 0.9217187307074947
+        },
+        "DecisionTree": {
+          "precision": 0.9978622327790974,
+          "recall": 0.9979807578097161,
+          "f1": 0.997921491775046
+        }
+      }
+    },
+    "4": {
+      "seconds": 221,
+      "train": {
+        "PCA": {
+          "precision": 0.9746100834240116,
+          "recall": 0.638318090034446,
+          "f1": 0.7714060144979545
+        },
+        "InvariantsMiner": {
+          "precision": 0.888628762541806,
+          "recall": 0.9467870293384012,
+          "f1": 0.9167864742078325
+        },
+        "LogClustering": {
+          "precision": 1.0,
+          "recall": 0.7188502197410619,
+          "f1": 0.8364314836569691
+        },
+        "IsolationForest": {
+          "precision": 0.8308936825885979,
+          "recall": 0.7686186007839411,
+          "f1": 0.7985438390818782
+        },
+        "LR": {
+          "precision": 0.9564730754881233,
+          "recall": 0.913528922674902,
+          "f1": 0.9345078979343864
+        },
+        "SVM": {
+          "precision": 0.9616154038509628,
+          "recall": 0.913528922674902,
+          "f1": 0.9369555948102578
+        },
+        "DecisionTree": {
+          "precision": 0.99810224172696,
+          "recall": 0.9995248841905214,
+          "f1": 0.9988130563798221
+        }
+      },
+      "test": {
+        "PCA": {
+          "precision": 0.9748221127531472,
+          "recall": 0.6346359425109871,
+          "f1": 0.7687769784172663
+        },
+        "InvariantsMiner": {
+          "precision": 0.8875125544024104,
+          "recall": 0.9446490081957477,
+          "f1": 0.9151898734177216
+        },
+        "LogClustering": {
+          "precision": 1.0,
+          "recall": 0.7202755671694976,
+          "f1": 0.8373955672167369
+        },
+        "IsolationForest": {
+          "precision": 0.8296305700139647,
+          "recall": 0.776220453735598,
+          "f1": 0.8020373097692685
+        },
+        "LR": {
+          "precision": 0.954829049163963,
+          "recall": 0.9088965435324861,
+          "f1": 0.931296780867766
+        },
+        "SVM": {
+          "precision": 0.9592680787066048,
+          "recall": 0.9091341014372253,
+          "f1": 0.9335284790828149
+        },
+        "DecisionTree": {
+          "precision": 0.9978617248752673,
+          "recall": 0.9977431999049768,
+          "f1": 0.997802458870345
+        }
+      }
+    }
+  },
+  "comparison": {
+    "LR": {
+      "readme_name": "LR",
+      "published": {
+        "precision": 0.955,
+        "recall": 0.911,
+        "f1": 0.933
+      },
+      "reproduced": {
+        "precision": {
+          "mean": 0.954853,
+          "min": 0.954783,
+          "max": 0.954958
+        },
+        "recall": {
+          "mean": 0.909894,
+          "min": 0.908897,
+          "max": 0.911628
+        },
+        "f1": {
+          "mean": 0.931831,
+          "min": 0.931297,
+          "max": 0.93279
+        }
+      },
+      "f1_difference": -0.001169
+    },
+    "DecisionTree": {
+      "readme_name": "Decision Tree",
+      "published": {
+        "precision": 0.998,
+        "recall": 0.998,
+        "f1": 0.998
+      },
+      "reproduced": {
+        "precision": {
+          "mean": 0.997862,
+          "min": 0.997862,
+          "max": 0.997862
+        },
+        "recall": {
+          "mean": 0.997862,
+          "min": 0.997743,
+          "max": 0.997981
+        },
+        "f1": {
+          "mean": 0.997862,
+          "min": 0.997802,
+          "max": 0.997921
+        }
+      },
+      "f1_difference": -0.000138
+    },
+    "SVM": {
+      "readme_name": "SVM",
+      "published": {
+        "precision": 0.959,
+        "recall": 0.97,
+        "f1": 0.965
+      },
+      "reproduced": {
+        "precision": {
+          "mean": 0.959207,
+          "min": 0.95861,
+          "max": 0.959635
+        },
+        "recall": {
+          "mean": 0.917164,
+          "min": 0.886685,
+          "max": 0.969949
+        },
+        "f1": {
+          "mean": 0.9375,
+          "min": 0.921719,
+          "max": 0.964564
+        }
+      },
+      "f1_difference": -0.0275
+    },
+    "LOF": {
+      "readme_name": "LOF",
+      "published": {
+        "precision": 0.967,
+        "recall": 0.561,
+        "f1": 0.71
+      },
+      "reproduced": null
+    },
+    "OneClassSVM": {
+      "readme_name": "One-Class SVM",
+      "published": {
+        "precision": 0.995,
+        "recall": 0.222,
+        "f1": 0.363
+      },
+      "reproduced": null
+    },
+    "IsolationForest": {
+      "readme_name": "Isolation Forest",
+      "published": {
+        "precision": 0.83,
+        "recall": 0.776,
+        "f1": 0.802
+      },
+      "reproduced": {
+        "precision": {
+          "mean": 0.829631,
+          "min": 0.829631,
+          "max": 0.829631
+        },
+        "recall": {
+          "mean": 0.77622,
+          "min": 0.77622,
+          "max": 0.77622
+        },
+        "f1": {
+          "mean": 0.802037,
+          "min": 0.802037,
+          "max": 0.802037
+        }
+      },
+      "f1_difference": 3.7e-05
+    },
+    "PCA": {
+      "readme_name": "PCA",
+      "published": {
+        "precision": 0.975,
+        "recall": 0.635,
+        "f1": 0.769
+      },
+      "reproduced": {
+        "precision": {
+          "mean": 0.974822,
+          "min": 0.974822,
+          "max": 0.974822
+        },
+        "recall": {
+          "mean": 0.634636,
+          "min": 0.634636,
+          "max": 0.634636
+        },
+        "f1": {
+          "mean": 0.768777,
+          "min": 0.768777,
+          "max": 0.768777
+        }
+      },
+      "f1_difference": -0.000223
+    },
+    "InvariantsMiner": {
+      "readme_name": "Invariants Mining",
+      "published": {
+        "precision": 0.888,
+        "recall": 0.945,
+        "f1": 0.915
+      },
+      "reproduced": {
+        "precision": {
+          "mean": 0.887513,
+          "min": 0.887513,
+          "max": 0.887513
+        },
+        "recall": {
+          "mean": 0.944649,
+          "min": 0.944649,
+          "max": 0.944649
+        },
+        "f1": {
+          "mean": 0.91519,
+          "min": 0.91519,
+          "max": 0.91519
+        }
+      },
+      "f1_difference": 0.00019
+    },
+    "LogClustering": {
+      "readme_name": "Clustering",
+      "published": {
+        "precision": 1.0,
+        "recall": 0.72,
+        "f1": 0.837
+      },
+      "reproduced": {
+        "precision": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "recall": {
+          "mean": 0.720371,
+          "min": 0.720276,
+          "max": 0.720513
+        },
+        "f1": {
+          "mean": 0.83746,
+          "min": 0.837396,
+          "max": 0.837556
+        }
+      },
+      "f1_difference": 0.00046
+    }
+  },
+  "not_in_script": [
+    "LOF",
+    "OneClassSVM"
+  ]
+}

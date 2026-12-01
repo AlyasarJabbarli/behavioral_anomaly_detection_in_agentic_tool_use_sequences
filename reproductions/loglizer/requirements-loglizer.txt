@@ -1,0 +1,23 @@
+# Python 3.8. The authors published their HDFS table in February-March 2019
+# and pin no versions (requirements.txt: "sklearn, pandas"), so this uses the
+# releases of that time where Python 3.8 allows it:
+# - pandas 0.24.2: pandas 0.25 keeps the insertion order of columns built
+#   from a list of dicts (before, they were sorted). loglizer builds its event
+#   count matrix that way, and the column order changes which invariants
+#   InvariantsMiner keeps.
+# - scikit-learn 0.21.3: last release whose LogisticRegression default
+#   solver is liblinear, as in 2019 (0.22 changed it).
+# Neither has a ready-made package for Python 3.8; both are built from source
+# afterwards, see reproductions/loglizer/README.md.
+numpy==1.17.5
+scipy==1.3.3
+python-dateutil==2.8.0
+pytz==2019.1
+joblib==0.14.1
+PyYAML==6.0.2
+pip==24.0
+# Needed to build pandas and scikit-learn from source. Newer wheel releases
+# reject pandas 0.24.2's dependency "pytz>=2011k".
+cython==0.29.36
+setuptools<60
+wheel==0.37.1

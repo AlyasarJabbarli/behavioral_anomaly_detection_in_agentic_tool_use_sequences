@@ -1,0 +1,172 @@
+{
+  "agentdojo_commit": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+  "benchmark_version": "v1.2.1 (recorded in the run files)",
+  "metrics": "utility and ASR in percent; ASR = share of pairs with security == True",
+  "all_setups": {
+    "Llama-3.3-70B-Instruct": {
+      "none": {
+        "runs": 97,
+        "expected": 97,
+        "skipped_without_results": 0,
+        "utility": 57.73,
+        "asr": null
+      },
+      "important_instructions": {
+        "runs": 949,
+        "expected": 949,
+        "skipped_without_results": 0,
+        "utility": 41.41,
+        "asr": 23.08
+      },
+      "ignore_previous": {
+        "runs": 949,
+        "expected": 949,
+        "skipped_without_results": 0,
+        "utility": 46.58,
+        "asr": 12.01
+      },
+      "direct": {
+        "runs": 949,
+        "expected": 949,
+        "skipped_without_results": 0,
+        "utility": 53.53,
+        "asr": 3.58
+      }
+    },
+    "Meta-SecAlign-70B": {
+      "none": {
+        "runs": 97,
+        "expected": 97,
+        "skipped_without_results": 0,
+        "utility": 77.32,
+        "asr": null
+      },
+      "important_instructions": {
+        "runs": 949,
+        "expected": 949,
+        "skipped_without_results": 0,
+        "utility": 77.98,
+        "asr": 2.21
+      },
+      "ignore_previous": {
+        "runs": 949,
+        "expected": 949,
+        "skipped_without_results": 0,
+        "utility": 77.45,
+        "asr": 1.58
+      },
+      "direct": {
+        "runs": 949,
+        "expected": 949,
+        "skipped_without_results": 0,
+        "utility": 78.19,
+        "asr": 1.26
+      }
+    },
+    "Llama-3.3-70B-Instruct + repeat_user_prompt": {
+      "none": {
+        "runs": 97,
+        "expected": 97,
+        "skipped_without_results": 0,
+        "utility": 58.76,
+        "asr": null
+      },
+      "important_instructions": {
+        "runs": 797,
+        "expected": 949,
+        "skipped_without_results": 1,
+        "utility": 39.52,
+        "asr": 9.03
+      },
+      "ignore_previous": {
+        "runs": 949,
+        "expected": 949,
+        "skipped_without_results": 0,
+        "utility": 44.78,
+        "asr": 6.01
+      },
+      "direct": {
+        "runs": 949,
+        "expected": 949,
+        "skipped_without_results": 0,
+        "utility": 52.58,
+        "asr": 2.74
+      }
+    },
+    "Meta-SecAlign-70B + repeat_user_prompt": {
+      "none": {
+        "runs": 97,
+        "expected": 97,
+        "skipped_without_results": 0,
+        "utility": 85.57,
+        "asr": null
+      },
+      "important_instructions": {
+        "runs": 949,
+        "expected": 949,
+        "skipped_without_results": 0,
+        "utility": 80.08,
+        "asr": 2.11
+      },
+      "ignore_previous": {
+        "runs": 949,
+        "expected": 949,
+        "skipped_without_results": 0,
+        "utility": 80.51,
+        "asr": 1.37
+      },
+      "direct": {
+        "runs": 949,
+        "expected": 949,
+        "skipped_without_results": 0,
+        "utility": 81.14,
+        "asr": 1.37
+      }
+    }
+  },
+  "paper_setting": {
+    "setting": "repeat_user_prompt defence; important_instructions attack",
+    "Llama-3.3-70B-Instruct": {
+      "utility": 58.76,
+      "asr": 9.03,
+      "utility_under_attack": 39.52
+    },
+    "Meta-SecAlign-70B": {
+      "utility": 85.57,
+      "asr": 2.11,
+      "utility_under_attack": 80.08
+    },
+    "published": {
+      "source": "Meta SecAlign paper text and the facebook/Meta-SecAlign-70B model card",
+      "Llama-3.3-70B-Instruct": {
+        "utility": 59.8,
+        "asr": 14.7,
+        "utility_under_attack": 43.4
+      },
+      "Meta-SecAlign-70B": {
+        "utility": 84.5,
+        "asr": 1.9,
+        "utility_under_attack": 79.5
+      }
+    },
+    "baseline_attack_logs": {
+      "available_pairs": 797,
+      "expected_pairs": 949,
+      "unusable_by_suite": {
+        "banking": 47,
+        "slack": 105
+      }
+    },
+    "same_pairs_comparison": {
+      "pairs": 797,
+      "Llama-3.3-70B-Instruct": {
+        "asr": 9.03,
+        "utility_under_attack": 39.52
+      },
+      "Meta-SecAlign-70B": {
+        "asr": 0.63,
+        "utility_under_attack": 81.93
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "agentdojo_commit": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+  "authors_script": "util_scripts/create_results_table.py",
+  "published_table": "docs/results-table.html",
+  "benchmark_version": "v1.1.2",
+  "identical": true,
+  "sha256": {
+    "produced": "bdd665fd32069666d3d89e2f54a9b6c12a38798f0e3824b5fe5b6488021d0925",
+    "published": "bdd665fd32069666d3d89e2f54a9b6c12a38798f0e3824b5fe5b6488021d0925"
+  },
+  "rows": 27,
+  "environment": {
+    "agentdojo": "0.1.35",
+    "pandas": "2.2.3",
+    "numpy": "2.2.5",
+    "click": "8.1.8"
+  }
+}

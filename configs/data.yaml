@@ -8,3 +8,17 @@ agentdojo_runs:
   raw_dir: data/raw/agentdojo
   # Lossless parse of every run file: one JSON object per run.
   processed_path: data/processed/agentdojo_runs.jsonl
+
+# Reproduction of He et al. (ISSRE 2016) with the authors' loglizer toolkit.
+loglizer:
+  repo_url: https://github.com/logpai/loglizer.git
+  commit: ac67f9727acb660687a77b9c8042553aaa185cd3
+  raw_dir: data/raw/loglizer
+
+hdfs_v1:
+  # Loghub HDFS_v1 (Zenodo record 8196385); only preprocessed/HDFS.npz is used.
+  url: https://zenodo.org/records/8196385/files/HDFS_v1.zip?download=1
+  zip_md5: 76a24b4d9a6164d543fb275f89773260
+  npz_member: preprocessed/HDFS.npz
+  npz_sha256: 0ccfacd40ff339f7f1755906f8121c1589a20acb8a2a625839a5caa9f66d91a7
+  raw_dir: data/raw/loghub
