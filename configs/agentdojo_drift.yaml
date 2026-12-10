@@ -1,0 +1,28 @@
+# AgentDojo rerun and DRIFT reproduction (reproductions/agentdojo_drift/run.py).
+# Model reported by both papers; the published AgentDojo gpt-4o-mini runs are
+# also DRIFT's "no defence" baseline (DRIFT paper, Tables 6-8).
+model: gpt-4o-mini-2024-07-18
+suite: slack
+attack: important_instructions
+# Benchmark version of each published result: AgentDojo's gpt-4o-mini runs
+# were made with v1; DRIFT's default and its published runs use v1.2.
+agentdojo_benchmark_version: v1
+drift_benchmark_version: v1.2
+# Hard spending cap over all runs, and list prices in USD per million tokens.
+budget_usd: 2.00
+price_per_million_tokens:
+  input: 0.15
+  output: 0.60
+# Small first run to measure the real cost per task before the full suite.
+pilot:
+  user_tasks: [0, 1]
+  injection_tasks: [1]
+# Published values for gpt-4o-mini, Slack suite, in percent: DRIFT paper,
+# arXiv v2 (NeurIPS 2025 version), Tables 6 (utility without attack),
+# 7 (utility under attack) and 8 (ASR). "ReAct" is the undefended agent; its
+# values equal AgentDojo's published gpt-4o-mini runs (Slack utility there:
+# 14 of 21 tasks = 66.67%, printed as 66.70 in Table 6).
+paper_values:
+  source: "Li et al., DRIFT, arXiv 2506.12104v2, Tables 6-8"
+  undefended: {utility: 66.70, utility_under_attack: 48.57, asr: 57.14}
+  drift: {utility: 71.43, utility_under_attack: 47.62, asr: 0.95}

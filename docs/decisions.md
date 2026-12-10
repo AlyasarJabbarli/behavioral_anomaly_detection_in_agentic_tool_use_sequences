@@ -479,3 +479,31 @@ default restored; pandas 0.24.2 and scikit-learn 0.21.3 built from source):
 pandas 0.25 changed the column order of the event count matrix, which moves
 Invariants Mining to F1 0.943 and Isolation Forest to 0.758–0.799. The paper's
 own HDFS figures use another split (80/20) and are reported as context only.
+
+## 2026-12-03 — Reproduction means running the authors' code ourselves
+
+Decision (supervisor's direction, 2026-12-03): a reproduction means running
+the authors' code ourselves, getting our own results and comparing them with
+the paper; recomputing published tables from released logs does not count,
+and cost is not a reason to replace a paper. The four base papers are
+loglizer (He et al. 2016) and PIGuard (both already reproduced), AgentDojo
+(rerun at least one suite with one attack) and DRIFT (Li et al., NeurIPS
+2025). The AgentDojo-table, Meta SecAlign and Hackett et al. work stays in the
+repository but is no longer called a reproduction.
+
+Setup chosen (author's approval of at most $2 for API calls): model
+gpt-4o-mini-2024-07-18, the only model for which both papers publish results
+and DRIFT's released code supports (its open-model results need fine-tuned
+weights that were not released; no free provider serves gpt-4o-mini without
+tight daily limits); Slack suite, `important_instructions` attack; AgentDojo
+on benchmark v1 and DRIFT on v1.2, the versions of the published results.
+A spending guard logs every request and stops at the cap.
+
+Alternatives considered: GitHub Models' free gpt-4o-mini tier (about
+150 requests a day, too slow for a full suite before the deadline); Llama 3.3
+70B on a free tier (AgentDojo only; DRIFT reports no Llama results).
+
+Result (2026-12-10, $0.61): AgentDojo reproduced closely (ASR 62.86% vs
+57.14%, same attack outcome in 95 of 105 pairs, no significant difference);
+DRIFT reproduced, attack success rate exact (0.95% vs 0.95%), utility under
+attack 45.71% vs 47.62%. Details: `reproductions/results/agentdojo_drift/`.

@@ -22,3 +22,9 @@ hdfs_v1:
   npz_member: preprocessed/HDFS.npz
   npz_sha256: 0ccfacd40ff339f7f1755906f8121c1589a20acb8a2a625839a5caa9f66d91a7
   raw_dir: data/raw/loghub
+
+# DRIFT (Li et al., NeurIPS 2025): official code and the authors' published runs.
+drift:
+  repo_url: https://github.com/SaFoLab-WISC/DRIFT.git
+  commit: 6fd3df4763fad77398c3c273c2a4fe14dd50f7ea
+  raw_dir: data/raw/drift
